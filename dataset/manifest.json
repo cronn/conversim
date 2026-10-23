@@ -1,0 +1,4418 @@
+{
+  "name": "StiAna",
+  "generator": "conversim",
+  "splits": {
+    "sti_cloned": {
+      "description": "Generated conversations, text and record.",
+      "samples": 401
+    },
+    "sti_real": {
+      "description": "Generated scripts performed by human speakers, with a hand-corrected transcript of what was actually said (recordings are not released).",
+      "samples": 28
+    },
+    "sti_simple": {
+      "description": "Earlier generation without variation configuration or topic planner (control for diversity analysis).",
+      "samples": 51
+    }
+  },
+  "language": "Deutsch",
+  "samples": [
+    {
+      "id": "sti_cloned/0001",
+      "split": "sti_cloned",
+      "turns": 55,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0002",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0003",
+      "split": "sti_cloned",
+      "turns": 56,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0004",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0005",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0006",
+      "split": "sti_cloned",
+      "turns": 60,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0007",
+      "split": "sti_cloned",
+      "turns": 59,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0008",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0009",
+      "split": "sti_cloned",
+      "turns": 50,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0010",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0011",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0012",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0013",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0014",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0015",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0016",
+      "split": "sti_cloned",
+      "turns": 47,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0017",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0018",
+      "split": "sti_cloned",
+      "turns": 47,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0019",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0020",
+      "split": "sti_cloned",
+      "turns": 42,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0021",
+      "split": "sti_cloned",
+      "turns": 47,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0022",
+      "split": "sti_cloned",
+      "turns": 64,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0023",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0024",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0025",
+      "split": "sti_cloned",
+      "turns": 50,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0026",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0027",
+      "split": "sti_cloned",
+      "turns": 59,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0028",
+      "split": "sti_cloned",
+      "turns": 42,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0029",
+      "split": "sti_cloned",
+      "turns": 45,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0030",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0031",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0032",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0033",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0034",
+      "split": "sti_cloned",
+      "turns": 47,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0035",
+      "split": "sti_cloned",
+      "turns": 46,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0036",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0037",
+      "split": "sti_cloned",
+      "turns": 67,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0038",
+      "split": "sti_cloned",
+      "turns": 50,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0039",
+      "split": "sti_cloned",
+      "turns": 54,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0040",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0041",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0042",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0043",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0044",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0045",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0046",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0047",
+      "split": "sti_cloned",
+      "turns": 14,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0048",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0049",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0050",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0051",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0052",
+      "split": "sti_cloned",
+      "turns": 52,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0053",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0054",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0055",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0056",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0057",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0058",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0059",
+      "split": "sti_cloned",
+      "turns": 49,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0060",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0061",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0062",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0063",
+      "split": "sti_cloned",
+      "turns": 55,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0064",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0065",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0066",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0067",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0068",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0069",
+      "split": "sti_cloned",
+      "turns": 26,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0070",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0071",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0072",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0073",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0074",
+      "split": "sti_cloned",
+      "turns": 26,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0075",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0076",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0077",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0078",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0079",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0080",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0081",
+      "split": "sti_cloned",
+      "turns": 45,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0082",
+      "split": "sti_cloned",
+      "turns": 63,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0083",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0084",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0085",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0086",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0087",
+      "split": "sti_cloned",
+      "turns": 65,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0088",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0089",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0090",
+      "split": "sti_cloned",
+      "turns": 24,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0091",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0092",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0093",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0094",
+      "split": "sti_cloned",
+      "turns": 24,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0095",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0096",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0097",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0098",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0099",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0100",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0101",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0102",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0103",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0104",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0105",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0106",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0107",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0108",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0109",
+      "split": "sti_cloned",
+      "turns": 22,
+      "speakers": [
+        "Müller",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0110",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0111",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0112",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0113",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0114",
+      "split": "sti_cloned",
+      "turns": 20,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0115",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0116",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0117",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0118",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0119",
+      "split": "sti_cloned",
+      "turns": 54,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0120",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0121",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0122",
+      "split": "sti_cloned",
+      "turns": 18,
+      "speakers": [
+        "Müller",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0123",
+      "split": "sti_cloned",
+      "turns": 23,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0124",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0125",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0126",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0127",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0128",
+      "split": "sti_cloned",
+      "turns": 15,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0129",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0130",
+      "split": "sti_cloned",
+      "turns": 56,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0131",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0132",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0133",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0134",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0135",
+      "split": "sti_cloned",
+      "turns": 69,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0136",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0137",
+      "split": "sti_cloned",
+      "turns": 19,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0138",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0139",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0140",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0141",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Schneider",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0142",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0143",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0144",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0145",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0146",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0147",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0148",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0149",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0150",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0151",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0152",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0153",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0154",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0155",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0156",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0157",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0158",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0159",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0160",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0161",
+      "split": "sti_cloned",
+      "turns": 22,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0162",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0163",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0164",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0165",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0166",
+      "split": "sti_cloned",
+      "turns": 62,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0167",
+      "split": "sti_cloned",
+      "turns": 12,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0168",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0169",
+      "split": "sti_cloned",
+      "turns": 15,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0170",
+      "split": "sti_cloned",
+      "turns": 20,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0171",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0172",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0173",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0174",
+      "split": "sti_cloned",
+      "turns": 56,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0175",
+      "split": "sti_cloned",
+      "turns": 63,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0176",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0177",
+      "split": "sti_cloned",
+      "turns": 62,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0178",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0179",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0180",
+      "split": "sti_cloned",
+      "turns": 64,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0181",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0182",
+      "split": "sti_cloned",
+      "turns": 16,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0183",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0184",
+      "split": "sti_cloned",
+      "turns": 15,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0185",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0186",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0187",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0188",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0189",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0190",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0191",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0192",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0193",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0194",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0195",
+      "split": "sti_cloned",
+      "turns": 21,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0196",
+      "split": "sti_cloned",
+      "turns": 23,
+      "speakers": [
+        "Müller",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0197",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0198",
+      "split": "sti_cloned",
+      "turns": 17,
+      "speakers": [
+        "Müller",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0199",
+      "split": "sti_cloned",
+      "turns": 63,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0200",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0201",
+      "split": "sti_cloned",
+      "turns": 19,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0202",
+      "split": "sti_cloned",
+      "turns": 52,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0203",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0204",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0205",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0206",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0207",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0208",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0209",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0210",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0211",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0212",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0213",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0214",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0215",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0216",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0217",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0218",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0219",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0220",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0221",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0222",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0223",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0224",
+      "split": "sti_cloned",
+      "turns": 26,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0225",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0226",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0227",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0228",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0229",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0230",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0231",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0232",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0233",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0234",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0235",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0236",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0237",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0238",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0239",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0240",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0241",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0242",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0243",
+      "split": "sti_cloned",
+      "turns": 24,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0244",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0245",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0246",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0247",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0248",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0249",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0250",
+      "split": "sti_cloned",
+      "turns": 45,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0251",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0252",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0253",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0254",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0255",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0256",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0257",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0258",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Schneider",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0259",
+      "split": "sti_cloned",
+      "turns": 57,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0260",
+      "split": "sti_cloned",
+      "turns": 23,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0261",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0262",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0263",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0264",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0265",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0266",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0267",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0268",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0269",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0270",
+      "split": "sti_cloned",
+      "turns": 63,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0271",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0272",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0273",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0274",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0275",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0276",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0277",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0278",
+      "split": "sti_cloned",
+      "turns": 22,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0279",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0280",
+      "split": "sti_cloned",
+      "turns": 55,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0281",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0282",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0283",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0284",
+      "split": "sti_cloned",
+      "turns": 55,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0285",
+      "split": "sti_cloned",
+      "turns": 23,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0286",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0287",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0288",
+      "split": "sti_cloned",
+      "turns": 54,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0289",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0290",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0291",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0292",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Schneider",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0293",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0294",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0295",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0296",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0297",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Schneider",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0298",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0299",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0300",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0301",
+      "split": "sti_cloned",
+      "turns": 62,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0302",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0303",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0304",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0305",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0306",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0307",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0308",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0309",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0310",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0311",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0312",
+      "split": "sti_cloned",
+      "turns": 62,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0313",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0314",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0315",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0316",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0317",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0318",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0319",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0320",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Weber",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0321",
+      "split": "sti_cloned",
+      "turns": 59,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0322",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0323",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0324",
+      "split": "sti_cloned",
+      "turns": 47,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0325",
+      "split": "sti_cloned",
+      "turns": 44,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0326",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0327",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0328",
+      "split": "sti_cloned",
+      "turns": 40,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0329",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0330",
+      "split": "sti_cloned",
+      "turns": 55,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0331",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0332",
+      "split": "sti_cloned",
+      "turns": 52,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0333",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0334",
+      "split": "sti_cloned",
+      "turns": 60,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0335",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Müller",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0336",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0337",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0338",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0339",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0340",
+      "split": "sti_cloned",
+      "turns": 64,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0341",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0342",
+      "split": "sti_cloned",
+      "turns": 26,
+      "speakers": [
+        "Yilmaz",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0343",
+      "split": "sti_cloned",
+      "turns": 43,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0344",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0345",
+      "split": "sti_cloned",
+      "turns": 51,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0346",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0347",
+      "split": "sti_cloned",
+      "turns": 24,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0348",
+      "split": "sti_cloned",
+      "turns": 60,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0349",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0350",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0351",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0352",
+      "split": "sti_cloned",
+      "turns": 56,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0353",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0354",
+      "split": "sti_cloned",
+      "turns": 53,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0355",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0356",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0357",
+      "split": "sti_cloned",
+      "turns": 60,
+      "speakers": [
+        "Müller",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0358",
+      "split": "sti_cloned",
+      "turns": 50,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0359",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0360",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0361",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0362",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0363",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0364",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0365",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0366",
+      "split": "sti_cloned",
+      "turns": 59,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0367",
+      "split": "sti_cloned",
+      "turns": 59,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0368",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0369",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0370",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0371",
+      "split": "sti_cloned",
+      "turns": 41,
+      "speakers": [
+        "Schneider",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0372",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0373",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0374",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0375",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0376",
+      "split": "sti_cloned",
+      "turns": 48,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0377",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0378",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0379",
+      "split": "sti_cloned",
+      "turns": 37,
+      "speakers": [
+        "Müller",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0380",
+      "split": "sti_cloned",
+      "turns": 46,
+      "speakers": [
+        "Weber",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_cloned/0381",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_cloned/0382",
+      "split": "sti_cloned",
+      "turns": 38,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0383",
+      "split": "sti_cloned",
+      "turns": 33,
+      "speakers": [
+        "Müller",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0384",
+      "split": "sti_cloned",
+      "turns": 31,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0385",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0386",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Weber",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0387",
+      "split": "sti_cloned",
+      "turns": 34,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0388",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0389",
+      "split": "sti_cloned",
+      "turns": 32,
+      "speakers": [
+        "Lehmann",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0390",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0391",
+      "split": "sti_cloned",
+      "turns": 36,
+      "speakers": [
+        "Weber",
+        "Kim"
+      ]
+    },
+    {
+      "id": "sti_cloned/0392",
+      "split": "sti_cloned",
+      "turns": 30,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0393",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0394",
+      "split": "sti_cloned",
+      "turns": 39,
+      "speakers": [
+        "Müller",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0395",
+      "split": "sti_cloned",
+      "turns": 24,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0396",
+      "split": "sti_cloned",
+      "turns": 27,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_cloned/0397",
+      "split": "sti_cloned",
+      "turns": 26,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_cloned/0398",
+      "split": "sti_cloned",
+      "turns": 35,
+      "speakers": [
+        "Weber",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_cloned/0399",
+      "split": "sti_cloned",
+      "turns": 25,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_cloned/0400",
+      "split": "sti_cloned",
+      "turns": 29,
+      "speakers": [
+        "Weber",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_cloned/0401",
+      "split": "sti_cloned",
+      "turns": 28,
+      "speakers": [
+        "Weber",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_real/0001",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 59,
+      "speakers": [
+        "Lehmann",
+        "Jonas"
+      ]
+    },
+    {
+      "id": "sti_real/0002",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 29,
+      "speakers": [
+        "Lehmann",
+        "Alex"
+      ]
+    },
+    {
+      "id": "sti_real/0003",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 30,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_real/0004",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 36,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_real/0005",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 25,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0006",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 35,
+      "speakers": [
+        "Lehmann",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_real/0007",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 28,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_real/0008",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_real/0009",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 37,
+      "speakers": [
+        "Lehmann",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_real/0010",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_real/0011",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0012",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 35,
+      "speakers": [
+        "Yilmaz",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_real/0013",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 37,
+      "speakers": [
+        "Yilmaz",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_real/0014",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 33,
+      "speakers": [
+        "Yilmaz",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_real/0015",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_real/0016",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_real/0017",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 32,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0018",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Mika"
+      ]
+    },
+    {
+      "id": "sti_real/0019",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 39,
+      "speakers": [
+        "Schneider",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_real/0020",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 37,
+      "speakers": [
+        "Schneider",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_real/0021",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 35,
+      "speakers": [
+        "Schneider",
+        "Sascha"
+      ]
+    },
+    {
+      "id": "sti_real/0022",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 33,
+      "speakers": [
+        "Schneider",
+        "Jessy"
+      ]
+    },
+    {
+      "id": "sti_real/0023",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 33,
+      "speakers": [
+        "Schneider",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0024",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 29,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0025",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 41,
+      "speakers": [
+        "Lehmann",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_real/0026",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 39,
+      "speakers": [
+        "Lehmann",
+        "Luca"
+      ]
+    },
+    {
+      "id": "sti_real/0027",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 31,
+      "speakers": [
+        "Lehmann",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "sti_real/0028",
+      "split": "sti_real",
+      "generation_round": null,
+      "turns": 31,
+      "speakers": [
+        "Yilmaz",
+        "Robin"
+      ]
+    },
+    {
+      "id": "sti_simple/0001",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 43,
+      "speakers": [
+        "Elena",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0002",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 69,
+      "speakers": [
+        "Menter",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0003",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 52,
+      "speakers": [
+        "Elena",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0004",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Menter",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0005",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 49,
+      "speakers": [
+        "Klein",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0006",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 47,
+      "speakers": [
+        "Elena",
+        "Bernd"
+      ]
+    },
+    {
+      "id": "sti_simple/0007",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 55,
+      "speakers": [
+        "Jonas",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0008",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 52,
+      "speakers": [
+        "Elena",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0009",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 63,
+      "speakers": [
+        "Menter",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0010",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 52,
+      "speakers": [
+        "Hannah",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0011",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Hannah",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0012",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 67,
+      "speakers": [
+        "Menter",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0013",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 67,
+      "speakers": [
+        "Menter",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0014",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Klein",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0015",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 46,
+      "speakers": [
+        "Elena",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0016",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 63,
+      "speakers": [
+        "Menter",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0017",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 63,
+      "speakers": [
+        "Menter",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0018",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 79,
+      "speakers": [
+        "Menter",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0019",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 60,
+      "speakers": [
+        "Menter",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0020",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 59,
+      "speakers": [
+        "Menter",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0021",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 48,
+      "speakers": [
+        "Klein",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0022",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 58,
+      "speakers": [
+        "Hannah",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0023",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 51,
+      "speakers": [
+        "Elena",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0024",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 43,
+      "speakers": [
+        "Hannah",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0025",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 52,
+      "speakers": [
+        "Klein",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0026",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Jonas",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0027",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 55,
+      "speakers": [
+        "Hannah",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0028",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 57,
+      "speakers": [
+        "Hannah",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0029",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 57,
+      "speakers": [
+        "Hannah",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0030",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Elena",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0031",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Elena",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0032",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 49,
+      "speakers": [
+        "Klein",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0033",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 51,
+      "speakers": [
+        "Jonas",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0034",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 56,
+      "speakers": [
+        "Jonas",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0035",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Klein",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0036",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Jonas",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0037",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 49,
+      "speakers": [
+        "Weber",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0038",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 48,
+      "speakers": [
+        "Jonas",
+        "Julian"
+      ]
+    },
+    {
+      "id": "sti_simple/0039",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Klein",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0040",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 65,
+      "speakers": [
+        "Jonas",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0041",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Elena",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0042",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 65,
+      "speakers": [
+        "Menter",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0043",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 55,
+      "speakers": [
+        "Jonas",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0044",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 51,
+      "speakers": [
+        "Elena",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0045",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 47,
+      "speakers": [
+        "Klein",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0046",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 53,
+      "speakers": [
+        "Elena",
+        "Thomas"
+      ]
+    },
+    {
+      "id": "sti_simple/0047",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Elena",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0048",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 45,
+      "speakers": [
+        "Hannah",
+        "Karsten"
+      ]
+    },
+    {
+      "id": "sti_simple/0049",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 51,
+      "speakers": [
+        "Klein",
+        "Lea"
+      ]
+    },
+    {
+      "id": "sti_simple/0050",
+      "split": "sti_simple",
+      "generation_round": null,
+      "turns": 52,
+      "speakers": [
+        "Hannah",
+        "Sandra"
+      ]
+    },
+    {
+      "id": "sti_simple/0051",
+      "split": "sti_simple",
+      "generation_round": null,
+      "language": null,
+      "turns": null,
+      "speakers": null
+    }
+  ]
+}
